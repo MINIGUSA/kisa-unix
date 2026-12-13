@@ -1,0 +1,14 @@
+mgmt (active)
+  target: default
+  interfaces: 
+  sources: 192.0.2.1/32
+  services: ssh
+  ports: 
+  rich rules: 
+public (active)
+  target: default
+  interfaces: ens160
+  sources: 
+  services: dhcpv6-client
+  ports: 
+  rich rules: 

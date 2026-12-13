@@ -1,0 +1,3 @@
+# Rocky 9 layout: Include first, drop-in value wins
+Include sshd_config.d/*.conf
+PermitRootLogin no

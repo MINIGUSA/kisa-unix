@@ -1,0 +1,4 @@
+# fixture	expected	rt
+lab2	양호
+hash-in-passwd	취약
+no-shadow	취약

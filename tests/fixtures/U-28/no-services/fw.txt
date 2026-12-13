@@ -1,0 +1,7 @@
+public (active)
+  target: default
+  interfaces: ens160
+  sources: 
+  services: ssh
+  ports: 8080/tcp
+  rich rules: 

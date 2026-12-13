@@ -1,0 +1,3 @@
+PermitRootLogin no
+Match User backup
+    PermitRootLogin yes

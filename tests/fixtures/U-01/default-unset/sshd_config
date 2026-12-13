@@ -1,0 +1,2 @@
+# no PermitRootLogin at all
+Port 22

@@ -1,0 +1,16 @@
+{
+  "item_id": "U-01",
+  "check": "check.sh",
+  "fix": "fix.sh",
+  "rollback": "rollback.sh",
+  "fixable": true,
+  "requires_restart": true,
+  "restart_hint": "systemctl reload sshd",
+  "touches": ["/etc/ssh/sshd_config", "/etc/ssh/sshd_config.d/00-kisa-U-01.conf"],
+  "platform": "RHEL 9 / Rocky Linux 9 기준. sshd_config.d drop-in 구조를 우선 사용",
+  "upstream_defects": [
+    "업스트림은 sshd_config 본문만 grep 하여 sshd_config.d drop-in 의 실효값을 놓친다",
+    "PermitRootLogin 미설정 시 OpenSSH 기본값(prohibit-password)을 고려하지 않는다",
+    "실서버에서는 조치 시 프로그램의 root SSH 접속이 끊겨 '의도적 제외' 로 처리했다 — 이 스크립트는 wheel 계정 안전장치로 해결"
+  ]
+}

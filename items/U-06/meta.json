@@ -1,0 +1,6 @@
+{"item_id": "U-06", "check": "check.sh", "fix": "fix.sh", "rollback": "rollback.sh", "fixable": true, "requires_restart": false,
+ "touches": ["/etc/pam.d/su"],
+ "interpretation": ["PAM(pam_wheel) 제한 또는 su 파일 권한 제한 중 하나면 양호", "가이드 예외: 일반 사용자 계정이 없으면 양호",
+                    "pam_wheel.so trust 는 '허용' 이지 '제한' 이 아니므로 제한으로 인정하지 않는다"],
+ "rocky9": ["/etc/pam.d/su 에 '#auth required pam_wheel.so use_uid' 가 주석으로 들어 있다 → 조치는 이 줄을 활성화 (lab2 실측)",
+            "su 는 4755 root:root 기본. 파일 권한 방식(chmod 4750, chgrp wheel)은 rpm -V 불일치를 만들어 쓰지 않는다"]}

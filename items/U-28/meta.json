@@ -1,0 +1,14 @@
+{
+ "item_id": "U-28",
+ "check": "check.sh",
+ "manual": "manual_guide.md",
+ "fixable": false,
+ "requires_restart": false,
+ "interpretation": [
+  "firewalld 활성 zone 에서 source 제한 없이 열린 서비스·포트가 있으면 취약 (가이드: 특정 호스트 IP 제한)",
+  "TCP Wrapper 는 RHEL 9 에 없으므로 판정에 쓰지 않는다"
+ ],
+ "rocky9": [
+  "lab2 기본: public zone 에 ssh·cockpit 이 모든 IP 에 열려 있어 취약 (lab2 실측)"
+ ]
+}

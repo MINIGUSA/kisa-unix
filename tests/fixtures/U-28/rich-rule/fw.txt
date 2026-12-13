@@ -1,0 +1,8 @@
+public (active)
+  target: default
+  interfaces: ens160
+  sources: 
+  services: dhcpv6-client
+  ports: 
+  rich rules: 
+	rule family="ipv4" source address="192.0.2.1/32" service name="ssh" accept

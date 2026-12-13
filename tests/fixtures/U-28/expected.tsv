@@ -1,0 +1,5 @@
+# fixture	expected	rt
+lab2	취약
+mgmt-zone	양호
+rich-rule	양호
+no-services	취약

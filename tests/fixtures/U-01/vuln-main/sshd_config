@@ -1,0 +1,3 @@
+# vuln
+Port 22
+PermitRootLogin yes

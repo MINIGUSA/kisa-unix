@@ -1,0 +1,7 @@
+# fixture	expected_result	roundtrip(y = fix/rollback 왕복 검증 대상)
+vuln-main	취약	y
+safe-main	양호
+default-unset	취약	y
+dropin-wins	취약	y
+match-block	양호
+equals-syntax	양호

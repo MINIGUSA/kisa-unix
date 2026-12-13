@@ -1,0 +1,7 @@
+# fixture	expected_result	roundtrip(y = fix/rollback 왕복 검증 대상)
+rocky-default	취약	y
+pam-enabled	양호
+perm-restricted	양호
+root-only	양호
+trust-only	취약	y
+wheel-empty	취약

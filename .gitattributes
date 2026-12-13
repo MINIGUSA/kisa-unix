@@ -1,0 +1,9 @@
+# 셸·데이터 파일은 윈도우에서도 항상 LF (\r: command not found 방지)
+*.sh    text eol=lf
+*.tsv   text eol=lf
+*.json  text eol=lf
+*.md    text eol=lf
+*.conf  text eol=lf
+tests/fixtures/**  text eol=lf
+# PowerShell 은 CRLF
+*.ps1   text eol=crlf
